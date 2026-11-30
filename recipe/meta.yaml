@@ -24,18 +24,22 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
+    - aiohttp
+    - cfapyx
+    - dask
+    - fastparquet
+    - globus-sdk <4
+    - netCDF4
     - numpy
     - pandas
-    - dask
-    - xarray
-    - netCDF4
-    - globus-sdk <4
+    - py-multihash <4
+    - pystac-client
+    - pyyaml
     - requests
     - requests-cache
-    - pyyaml
     - rich
-    - pystac-client
-    - py-multihash <4
+    - xarray
+    - zarr
 
 test:
   commands:
